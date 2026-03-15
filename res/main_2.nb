@@ -1,0 +1,307 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.2' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     10050,        299]
+NotebookOptionsPosition[      8620,        267]
+NotebookOutlinePosition[      9021,        283]
+CellTagsIndexPosition[      8978,        280]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{"1", ")"}], " ", "\:041e\:0447\:0438\:0441\:0442\:0438\:043c", " ",
+     "\:0432\:0441\:0451", " ", "\:0438", " ", 
+    "\:0437\:0430\:0434\:0430\:0434\:0438\:043c", " ", 
+    RowBox[{
+    "\[OpenCurlyDoubleQuote]", 
+     "\:0445\:043e\:043b\:043e\:0441\:0442\:043e\:0439", 
+     "\[CloseCurlyDoubleQuote]"}], " ", 
+    "\:043f\:0430\:0442\:0442\:0435\:0440\:043d"}], "*)"}], 
+  RowBox[{
+   RowBox[{
+    RowBox[{"ClearAll", "[", 
+     RowBox[{
+     "PoissonBracket", ",", "X", ",", "Y", ",", "x", ",", "y", ",", "p_x", ",",
+       "p_y"}], "]"}], ";"}], "\n", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"PoissonBracket", "[", 
+      RowBox[{"f_", ",", "g_", ",", "qs_List", ",", "ps_List"}], "]"}], ":=", 
+     RowBox[{"Sum", "[", 
+      RowBox[{
+       RowBox[{
+        RowBox[{
+         RowBox[{"D", "[", 
+          RowBox[{"f", ",", 
+           RowBox[{"qs", "[", 
+            RowBox[{"[", "i", "]"}], "]"}]}], "]"}], "*", 
+         RowBox[{"D", "[", 
+          RowBox[{"g", ",", 
+           RowBox[{"ps", "[", 
+            RowBox[{"[", "i", "]"}], "]"}]}], "]"}]}], "-", 
+        RowBox[{
+         RowBox[{"D", "[", 
+          RowBox[{"f", ",", 
+           RowBox[{"ps", "[", 
+            RowBox[{"[", "i", "]"}], "]"}]}], "]"}], "*", 
+         RowBox[{"D", "[", 
+          RowBox[{"g", ",", 
+           RowBox[{"qs", "[", 
+            RowBox[{"[", "i", "]"}], "]"}]}], "]"}]}]}], ",", 
+       RowBox[{"{", 
+        RowBox[{"i", ",", 
+         RowBox[{"Length", "[", "qs", "]"}]}], "}"}]}], "]"}]}], ";"}], 
+   "\[IndentingNewLine]", "\n", 
+   RowBox[{"(*", 
+    RowBox[{
+     RowBox[{
+      RowBox[{"2", ")"}], " ", "\:0417\:0430\:0434\:0430\:0451\:043c", " ", 
+      "H", " ", "\:0438", " ", "F", " ", "\:0441", " ", 
+      "\:0432\:0430\:0448\:0438\:043c\:0438", " ", 
+      RowBox[{"X", "[", "x", "]"}]}], ",", 
+     RowBox[{"Y", "[", "y", "]"}]}], "*)"}], "\[IndentingNewLine]", 
+   RowBox[{
+    RowBox[{"H", "=", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"Y", "[", "y", "]"}], " ", 
+         RowBox[{"p_x", "^", "2"}]}], "-", 
+        RowBox[{
+         RowBox[{"X", "[", "x", "]"}], " ", 
+         RowBox[{"p_y", "^", "2"}]}]}], ")"}], "/", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"X", "[", "x", "]"}], "-", 
+        RowBox[{"Y", "[", "y", "]"}]}], ")"}]}]}], ";"}], "\n", 
+   RowBox[{
+    RowBox[{"F", "=", 
+     RowBox[{
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"p_x", "^", "2"}], "-", 
+        RowBox[{"p_y", "^", "2"}]}], ")"}], "/", 
+      RowBox[{"(", 
+       RowBox[{
+        RowBox[{"X", "[", "x", "]"}], "-", 
+        RowBox[{"Y", "[", "y", "]"}]}], ")"}]}]}], ";"}], 
+   "\[IndentingNewLine]", "\n", 
+   RowBox[{"(*", 
+    RowBox[{
+     RowBox[{"3", ")"}], " ", "\:0421\:0447\:0438\:0442\:0430\:0435\:043c", " ",
+      "\:0438", " ", "\:0443\:043f\:0440\:043e\:0449\:0430\:0435\:043c"}], 
+    "*)"}], "\[IndentingNewLine]", 
+   RowBox[{"pb", "=", 
+    RowBox[{"Simplify", "@", 
+     RowBox[{"PoissonBracket", "[", 
+      RowBox[{"H", ",", "F", ",", 
+       RowBox[{"{", 
+        RowBox[{"x", ",", "y"}], "}"}], ",", 
+       RowBox[{"{", 
+        RowBox[{"p_x", ",", "p_y"}], "}"}]}], "]"}]}]}], "\n"}]}]], "Input",
+ CellChangeTimes->{{3.9594425278920937`*^9, 3.9594425278920937`*^9}},
+ CellLabel->"In[6]:=",ExpressionUUID->"a2bc1c93-6d16-ee4b-a4cf-0242ea72f52b"],
+
+Cell[BoxData["0"], "Output",
+ CellChangeTimes->{
+  3.95944252968379*^9, {3.9594437195197124`*^9, 3.9594437196118774`*^9}},
+ CellLabel->"Out[10]=",ExpressionUUID->"d5a45570-de2d-1649-b1da-25dd085c08f8"]
+}, Open  ]],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"A", " ", "=", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"Y", "[", "y", "]"}], " ", 
+       RowBox[{"p_x", "^", "2"}]}], "-", 
+      RowBox[{
+       RowBox[{"X", "[", "x", "]"}], " ", 
+       RowBox[{"p_y", "^", "2"}]}]}], ")"}], "/", 
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"X", "[", "x", "]"}], "-", 
+      RowBox[{"Y", "[", "y", "]"}]}], ")"}]}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"B", "=", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"p_x", "^", "2"}], "+", 
+      RowBox[{"p_y", "^", "2"}]}], ")"}], "/", 
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"X", "[", "x", "]"}], "-", 
+      RowBox[{"Y", "[", "y", "]"}]}], ")"}]}]}], ";"}]}], "Input",
+ CellChangeTimes->{{3.95944272952186*^9, 
+  3.9594427702427864`*^9}},ExpressionUUID->"e3c4c7ff-f794-a946-9d6e-\
+fbdd9201c50f"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"pbb", " ", "=", " ", 
+  RowBox[{"Simplify", "@", 
+   RowBox[{"PoissonBracket", "[", 
+    RowBox[{"A", ",", "B", ",", 
+     RowBox[{"{", 
+      RowBox[{"x", ",", "y"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"p_x", ",", "p_y"}], "}"}]}], "]"}]}]}]], "Input",
+ CellChangeTimes->{{3.9594427771984444`*^9, 3.959442791872137*^9}},
+ CellLabel->"In[62]:=",ExpressionUUID->"ba676951-d46a-e446-b701-1778789b0735"],
+
+Cell[BoxData["0"], "Output",
+ CellChangeTimes->{3.959442797549427*^9},
+ CellLabel->"Out[62]=",ExpressionUUID->"6853abb0-9bf0-654a-b079-2bc2c7f41830"]
+}, Open  ]],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"C", " ", "=", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{
+       RowBox[{"Y", "[", "y", "]"}], " ", 
+       RowBox[{"p_x", "^", "2"}]}], "+", 
+      RowBox[{
+       RowBox[{"X", "[", "x", "]"}], " ", 
+       RowBox[{"p_y", "^", "2"}]}]}], ")"}], "/", 
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"X", "[", "x", "]"}], "-", 
+      RowBox[{"Y", "[", "y", "]"}]}], ")"}]}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"Q", "=", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"p_x", "^", "2"}], "-", 
+      RowBox[{"p_y", "^", "2"}]}], ")"}], "/", 
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"X", "[", "x", "]"}], "-", 
+      RowBox[{"Y", "[", "y", "]"}]}], ")"}]}]}], ";"}]}], "Input",
+ CellChangeTimes->{{3.959442903284073*^9, 
+  3.9594429216895294`*^9}},ExpressionUUID->"4a396ebc-fad7-4446-b361-\
+7738d9105ade"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"pbbb", " ", "=", " ", 
+  RowBox[{"Simplify", "@", 
+   RowBox[{"PoissonBracket", "[", 
+    RowBox[{"A", ",", "B", ",", 
+     RowBox[{"{", 
+      RowBox[{"x", ",", "y"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"p_x", ",", "p_y"}], "}"}]}], "]"}]}]}]], "Input",
+ CellChangeTimes->{3.959442930573591*^9},
+ CellLabel->"In[63]:=",ExpressionUUID->"642d3007-ab45-ca47-be74-926dca5b4a4b"],
+
+Cell[BoxData["0"], "Output",
+ CellChangeTimes->{3.959442933001219*^9},
+ CellLabel->"Out[63]=",ExpressionUUID->"2bb794ac-348e-474c-b1d5-40f159d14e4f"]
+}, Open  ]],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"L", " ", "=", " ", 
+   RowBox[{
+    RowBox[{"(", 
+     RowBox[{
+      RowBox[{"p_x", "^", "2"}], " ", "+", " ", 
+      RowBox[{"p_y", "^", "2"}]}], ")"}], "/", "2"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"R", " ", "=", " ", 
+   RowBox[{
+    RowBox[{"x", "*", "p_x"}], " ", "+", " ", 
+    RowBox[{"y", " ", "*", " ", "p_y"}]}]}], 
+  ";"}], "\[IndentingNewLine]"}], "Input",
+ CellChangeTimes->{{3.9594431990936317`*^9, 3.9594432435067825`*^9}, {
+  3.9594434637260017`*^9, 
+  3.959443466247305*^9}},ExpressionUUID->"7405887f-3aa8-9646-8375-\
+0a5a4dfb4686"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{"pa", " ", "=", " ", 
+  RowBox[{"Simplify", "@", 
+   RowBox[{"PoissonBracket", "[", 
+    RowBox[{"L", ",", "R", ",", 
+     RowBox[{"{", 
+      RowBox[{"x", ",", "y"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"p_x", ",", "p_y"}], "}"}]}], "]"}]}]}]], "Input",
+ CellChangeTimes->{{3.9594432698727074`*^9, 3.9594432809983253`*^9}, {
+  3.959443429471775*^9, 3.9594434312583656`*^9}, {3.9594434697888393`*^9, 
+  3.9594434700573044`*^9}},
+ CellLabel->"In[11]:=",ExpressionUUID->"b069aa65-8131-3049-b986-f458d6bcb6a0"],
+
+Cell[BoxData["0"], "Output",
+ CellChangeTimes->{3.9594432946860485`*^9, 3.9594434328978024`*^9, 
+  3.959443472112671*^9, 3.959443723414486*^9},
+ CellLabel->"Out[11]=",ExpressionUUID->"854fb984-33a4-e649-b4a3-52046d7e3611"]
+}, Open  ]]
+},
+WindowSize->{622, 725.5},
+WindowMargins->{{Automatic, 298}, {Automatic, 0}},
+FrontEndVersion->"14.2 for Microsoft Windows (64-bit) (March 14, 2025)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"a1e8e5a6-7494-a048-9db5-d2b6222494a7"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 3410, 96, 337, "Input",ExpressionUUID->"a2bc1c93-6d16-ee4b-a4cf-0242ea72f52b"],
+Cell[3989, 120, 201, 3, 32, "Output",ExpressionUUID->"d5a45570-de2d-1649-b1da-25dd085c08f8"]
+}, Open  ]],
+Cell[4205, 126, 887, 29, 47, "Input",ExpressionUUID->"e3c4c7ff-f794-a946-9d6e-fbdd9201c50f"],
+Cell[CellGroupData[{
+Cell[5117, 159, 435, 10, 42, "Input",ExpressionUUID->"ba676951-d46a-e446-b701-1778789b0735"],
+Cell[5555, 171, 149, 2, 32, "Output",ExpressionUUID->"6853abb0-9bf0-654a-b079-2bc2c7f41830"]
+}, Open  ]],
+Cell[5719, 176, 888, 29, 63, "Input",ExpressionUUID->"4a396ebc-fad7-4446-b361-7738d9105ade"],
+Cell[CellGroupData[{
+Cell[6632, 209, 410, 10, 42, "Input",ExpressionUUID->"642d3007-ab45-ca47-be74-926dca5b4a4b"],
+Cell[7045, 221, 149, 2, 32, "Output",ExpressionUUID->"2bb794ac-348e-474c-b1d5-40f159d14e4f"]
+}, Open  ]],
+Cell[7209, 226, 605, 17, 66, "Input",ExpressionUUID->"7405887f-3aa8-9646-8375-0a5a4dfb4686"],
+Cell[CellGroupData[{
+Cell[7839, 247, 540, 12, 42, "Input",ExpressionUUID->"b069aa65-8131-3049-b986-f458d6bcb6a0"],
+Cell[8382, 261, 222, 3, 51, "Output",ExpressionUUID->"854fb984-33a4-e649-b4a3-52046d7e3611"]
+}, Open  ]]
+}
+]
+*)
+

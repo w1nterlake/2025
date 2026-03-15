@@ -1,0 +1,305 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.2' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     11569,        297]
+NotebookOptionsPosition[     10889,        278]
+NotebookOutlinePosition[     11293,        294]
+CellTagsIndexPosition[     11250,        291]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{
+   RowBox[{"range", "=", "6"}], ";"}], "          ", 
+  RowBox[{"(*", 
+   RowBox[{
+   "\:043c\:0430\:0441\:0448\:0442\:0430\:0431", " ", "\:0432", " ", 
+    "\:043e\:0431\:0435\:0438\:0445", " ", "\:043e\:0441\:044f\:0445"}], 
+   "*)"}]}], "\n", 
+ RowBox[{
+  RowBox[{
+   RowBox[{"C1", "=", "4"}], ";"}], "          ", 
+  RowBox[{"(*", 
+   RowBox[{"--", 
+    RowBox[{"->", 
+     RowBox[{
+      RowBox[{"X", 
+       RowBox[{"(", "x\:2080", ")"}]}], "-", 
+      RowBox[{"Y", 
+       RowBox[{"(", "y\:2080", ")"}], " ", "\[FilledLeftTriangle]", " ", 
+       "\:0437\:0430\:043c\:0435\:043d\:0438\:0442\:0435", " ", 
+       "\:043d\:0430", " ", "\:0441\:0432\:043e\:0451", " ", 
+       "\:0447\:0438\:0441\:043b\:043e"}]}]}]}], "*)"}], 
+  "\[IndentingNewLine]"}], "\n", 
+ RowBox[{
+  RowBox[{"Manipulate", "[", 
+   RowBox[{
+    RowBox[{"ContourPlot", "[", 
+     RowBox[{
+      RowBox[{"Evaluate", "[", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"px", "^", "2"}], "-", 
+         RowBox[{"py", "^", "2"}]}], "==", 
+        RowBox[{"a", " ", "C1"}]}], "]"}], ",", 
+      RowBox[{"(*", 
+       RowBox[{"Evaluate", " ", 
+        RowBox[{"\:0432\:0430\:0436\:0435\:043d", "!"}]}], "*)"}], 
+      RowBox[{"{", 
+       RowBox[{"px", ",", 
+        RowBox[{"-", "range"}], ",", "range"}], "}"}], ",", 
+      RowBox[{"{", 
+       RowBox[{"py", ",", 
+        RowBox[{"-", "range"}], ",", "range"}], "}"}], ",", 
+      RowBox[{"PlotRange", "->", 
+       RowBox[{"{", 
+        RowBox[{
+         RowBox[{"{", 
+          RowBox[{
+           RowBox[{"-", "range"}], ",", "range"}], "}"}], ",", 
+         RowBox[{"{", 
+          RowBox[{
+           RowBox[{"-", "range"}], ",", "range"}], "}"}]}], "}"}]}], ",", 
+      RowBox[{"ContourStyle", "->", "Thick"}], ",", 
+      RowBox[{"AspectRatio", "->", "1"}], ",", 
+      RowBox[{"FrameLabel", "->", 
+       RowBox[{"{", 
+        RowBox[{"\"\<p_x\>\"", ",", "\"\<p_y\>\""}], "}"}]}]}], "]"}], ",", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{
+       "a", ",", "1", 
+        ",", "\"\<H\:2011\:0443\:0440\:043e\:0432\:0435\:043d\:044c a\>\""}], 
+       "}"}], ",", 
+      RowBox[{"-", "3"}], ",", "3", ",", "0.1"}], "}"}], ",", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"{", 
+       RowBox[{
+       "range", ",", "6", 
+        ",", "\"\<\:043c\:0430\:0441\:0448\:0442\:0430\:0431\>\""}], "}"}], ",",
+       "1", ",", "15", ",", "0.5"}], "}"}], ",", 
+    RowBox[{"TrackedSymbols", ":>", 
+     RowBox[{"{", 
+      RowBox[{"a", ",", "range"}], "}"}]}]}], "]"}], ";"}], "\n"}], "Input",
+ CellChangeTimes->{{3.961684934347107*^9, 3.9616849437668724`*^9}, {
+  3.96168500177647*^9, 3.9616850043508167`*^9}},
+ CellLabel->"In[24]:=",ExpressionUUID->"98ac0a88-1274-a346-9de2-68d35435b24e"],
+
+Cell[BoxData[""], "Input",
+ CellChangeTimes->{{3.9616854937879543`*^9, 
+  3.9616855103833466`*^9}},ExpressionUUID->"b750e841-aea3-284a-a1dc-\
+10670bad4134"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"(*", 
+   RowBox[{
+    RowBox[{
+     RowBox[{
+     "\:0434\:0438\:043d\:0430\:043c\:0438\:0447\:0435\:0441\:043a\:0438\:0439\
+", " ", "\:0433\:0440\:0430\:0444\:0438\:043a", " ", "a", " ", 
+      RowBox[{"px", "^", "2"}]}], "-", 
+     RowBox[{"b", " ", 
+      RowBox[{"py", "^", "2"}]}]}], "==", "c"}], "*)"}], 
+  RowBox[{
+   RowBox[{"Manipulate", "[", 
+    RowBox[{
+     RowBox[{"Module", "[", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"eqn", "=", 
+         RowBox[{
+          RowBox[{
+           RowBox[{"a", " ", 
+            RowBox[{"px", "^", "2"}]}], "-", 
+           RowBox[{"b", " ", 
+            RowBox[{"py", "^", "2"}]}]}], "==", "c"}]}], "}"}], ",", 
+       RowBox[{"If", "[", 
+        RowBox[{
+         RowBox[{
+          RowBox[{"a", "==", "0"}], "&&", 
+          RowBox[{"b", "==", "0"}]}], ",", 
+         RowBox[{"Style", "[", 
+          
+          RowBox[{"\"\<a \:0438 b \:043e\:0434\:043d\:043e\:0432\:0440\:0435\
+\:043c\:0435\:043d\:043d\:043e \:043d\:0443\:043b\:0438 \[LongDash] \:043a\
+\:0440\:0438\:0432\:0430\:044f \:043d\:0435 \:043e\:043f\:0440\:0435\:0434\
+\:0435\:043b\:0435\:043d\:0430\>\"", ",", "Red", ",", "Bold"}], "]"}], ",", 
+         RowBox[{"ContourPlot", "[", 
+          RowBox[{
+           RowBox[{"Evaluate", "[", "eqn", "]"}], ",", 
+           RowBox[{"(*", 
+            RowBox[{"Evaluate", " ", 
+             RowBox[{
+             "\:043e\:0431\:044f\:0437\:0430\:0442\:0435\:043b\:044c\:043d\
+\:043e", "!"}]}], "*)"}], 
+           RowBox[{"{", 
+            RowBox[{"px", ",", 
+             RowBox[{"-", "range"}], ",", "range"}], "}"}], ",", 
+           RowBox[{"{", 
+            RowBox[{"py", ",", 
+             RowBox[{"-", "range"}], ",", "range"}], "}"}], ",", 
+           RowBox[{"PlotRange", "->", 
+            RowBox[{"{", 
+             RowBox[{
+              RowBox[{"{", 
+               RowBox[{
+                RowBox[{"-", "range"}], ",", "range"}], "}"}], ",", 
+              RowBox[{"{", 
+               RowBox[{
+                RowBox[{"-", "range"}], ",", "range"}], "}"}]}], "}"}]}], ",", 
+           RowBox[{"ContourStyle", "->", "Thick"}], ",", 
+           RowBox[{"AspectRatio", "->", "1"}], ",", 
+           RowBox[{"FrameLabel", "->", 
+            RowBox[{"{", 
+             RowBox[{"\"\<p_x\>\"", ",", "\"\<p_y\>\""}], "}"}]}]}], "]"}]}], 
+        "]"}]}], "]"}], ",", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"a", ",", "1", ",", "\"\<a\>\""}], "}"}], ",", 
+       RowBox[{"-", "5"}], ",", "5", ",", "0.1", ",", 
+       RowBox[{"Appearance", "->", "\"\<Labeled\>\""}]}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"b", ",", "1", ",", "\"\<b\>\""}], "}"}], ",", 
+       RowBox[{"-", "5"}], ",", "5", ",", "0.1", ",", 
+       RowBox[{"Appearance", "->", "\"\<Labeled\>\""}]}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{"c", ",", "0", ",", "\"\<c\>\""}], "}"}], ",", 
+       RowBox[{"-", "25"}], ",", "25", ",", "0.5", ",", 
+       RowBox[{"Appearance", "->", "\"\<Labeled\>\""}]}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"{", 
+        RowBox[{
+        "range", ",", "5", 
+         ",", "\"\<\:043c\:0430\:0441\:0448\:0442\:0430\:0431\>\""}], "}"}], ",",
+        "1", ",", "20", ",", "0.5", ",", 
+       RowBox[{"Appearance", "->", "\"\<Labeled\>\""}]}], "}"}], ",", 
+     RowBox[{"TrackedSymbols", ":>", 
+      RowBox[{"{", 
+       RowBox[{"a", ",", "b", ",", "c", ",", "range"}], "}"}]}]}], "]"}], 
+   "\n"}]}]], "Input",
+ CellChangeTimes->{{3.961685544270876*^9, 3.961685544270876*^9}},
+ CellLabel->"In[27]:=",ExpressionUUID->"70d55de4-43f2-214b-b069-56d4d857f4bb"],
+
+Cell[BoxData[
+ TagBox[
+  StyleBox[
+   DynamicModuleBox[{$CellContext`a$$ = 
+    2.3000000000000007`, $CellContext`b$$ = -1.1999999999999997`, \
+$CellContext`c$$ = 7., $CellContext`range$$ = 20., Typeset`show$$ = True, 
+    Typeset`bookmarkList$$ = {}, Typeset`bookmarkMode$$ = "Menu", 
+    Typeset`animator$$, Typeset`animvar$$ = 1, Typeset`name$$ = 
+    "\"untitled\"", Typeset`specs$$ = {{{
+       Hold[$CellContext`a$$], 1, "a"}, -5, 5, 0.1, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`b$$], 1, "b"}, -5, 5, 0.1, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`c$$], 0, "c"}, -25, 25, 0.5, ControlType -> 
+      Manipulator}, {{
+       Hold[$CellContext`range$$], 5, 
+       "\:043c\:0430\:0441\:0448\:0442\:0430\:0431"}, 1, 20, 0.5, ControlType -> 
+      Manipulator}}, Typeset`size$$ = {
+    360., {174.01934136284723`, 179.75127495659723`}}, Typeset`update$$ = 0, 
+    Typeset`initDone$$, Typeset`skipInitDone$$ = True, 
+    Typeset`keyframeActionsQ$$ = False, Typeset`keyframeList$$ = {}}, 
+    DynamicBox[Manipulate`ManipulateBoxes[
+     1, StandardForm, 
+      "Variables" :> {$CellContext`a$$ = 1, $CellContext`b$$ = 
+        1, $CellContext`c$$ = 0, $CellContext`range$$ = 5}, 
+      "ControllerVariables" :> {}, 
+      "OtherVariables" :> {
+       Typeset`show$$, Typeset`bookmarkList$$, Typeset`bookmarkMode$$, 
+        Typeset`animator$$, Typeset`animvar$$, Typeset`name$$, 
+        Typeset`specs$$, Typeset`size$$, Typeset`update$$, Typeset`initDone$$,
+         Typeset`skipInitDone$$, Typeset`keyframeActionsQ$$, 
+        Typeset`keyframeList$$}, "Body" :> 
+      Module[{$CellContext`eqn$ = $CellContext`a$$ $CellContext`px^2 - \
+$CellContext`b$$ $CellContext`py^2 == $CellContext`c$$}, 
+        If[
+         And[$CellContext`a$$ == 0, $CellContext`b$$ == 0], 
+         Style[
+         "a \:0438 b \:043e\:0434\:043d\:043e\:0432\:0440\:0435\:043c\:0435\
+\:043d\:043d\:043e \:043d\:0443\:043b\:0438 \[LongDash] \:043a\:0440\:0438\
+\:0432\:0430\:044f \:043d\:0435 \:043e\:043f\:0440\:0435\:0434\:0435\:043b\
+\:0435\:043d\:0430", Red, Bold], 
+         ContourPlot[
+          
+          Evaluate[$CellContext`eqn$], {$CellContext`px, \
+-$CellContext`range$$, $CellContext`range$$}, {$CellContext`py, \
+-$CellContext`range$$, $CellContext`range$$}, 
+          PlotRange -> {{-$CellContext`range$$, $CellContext`range$$}, \
+{-$CellContext`range$$, $CellContext`range$$}}, ContourStyle -> Thick, 
+          AspectRatio -> 1, FrameLabel -> {"p_x", "p_y"}]]], 
+      "Specifications" :> {{{$CellContext`a$$, 1, "a"}, -5, 5, 0.1, 
+         Appearance -> "Labeled"}, {{$CellContext`b$$, 1, "b"}, -5, 5, 0.1, 
+         Appearance -> "Labeled"}, {{$CellContext`c$$, 0, "c"}, -25, 25, 0.5, 
+         Appearance -> 
+         "Labeled"}, {{$CellContext`range$$, 5, 
+          "\:043c\:0430\:0441\:0448\:0442\:0430\:0431"}, 1, 20, 0.5, 
+         Appearance -> "Labeled"}}, 
+      "Options" :> {
+       TrackedSymbols :> {$CellContext`a$$, $CellContext`b$$, \
+$CellContext`c$$, $CellContext`range$$}}, "DefaultOptions" :> {}],
+     ImageSizeCache->{405.1, {247.33018120659725`, 253.06211480034725`}},
+     SingleEvaluation->True],
+    Deinitialization:>None,
+    DynamicModuleValues:>{},
+    SynchronousInitialization->True,
+    UndoTrackedVariables:>{Typeset`show$$, Typeset`bookmarkMode$$},
+    UnsavedVariables:>{Typeset`initDone$$},
+    UntrackedVariables:>{Typeset`size$$}], "Manipulate",
+   Deployed->True,
+   StripOnInput->False],
+  Manipulate`InterpretManipulate[1]]], "Output",
+ CellChangeTimes->{3.9616855464134007`*^9},
+ CellLabel->"Out[27]=",ExpressionUUID->"e6a0d39d-8d61-2c48-92e1-a7bdfb7c06ab"]
+}, Open  ]]
+},
+WindowSize->{1280, 732},
+WindowMargins->{{-5.5, Automatic}, {Automatic, -5.5}},
+FrontEndVersion->"14.2 for Microsoft Windows (64-bit) (March 14, 2025)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"b4a8b53d-7457-c343-a59b-70f2deb6ba77"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[554, 20, 2775, 78, 191, "Input",ExpressionUUID->"98ac0a88-1274-a346-9de2-68d35435b24e"],
+Cell[3332, 100, 156, 3, 28, "Input",ExpressionUUID->"b750e841-aea3-284a-a1dc-10670bad4134"],
+Cell[CellGroupData[{
+Cell[3513, 107, 3713, 95, 223, "Input",ExpressionUUID->"70d55de4-43f2-214b-b069-56d4d857f4bb"],
+Cell[7229, 204, 3644, 71, 536, "Output",ExpressionUUID->"e6a0d39d-8d61-2c48-92e1-a7bdfb7c06ab"]
+}, Open  ]]
+}
+]
+*)
+
